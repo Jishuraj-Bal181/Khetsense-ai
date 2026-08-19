@@ -1,0 +1,7 @@
+{
+  "name": "KhetSense AI",
+  "description": "AI-Assisted precision nutrient & water management for smart farming and zone-specific irrigation & fertilizer recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
